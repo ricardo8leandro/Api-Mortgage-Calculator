@@ -1,0 +1,53 @@
+# =============================================================================
+# GITIGNORE PARA DISTRIBUIÇÃO WORDPRESS PLUGIN
+# =============================================================================
+
+# Composer Dependencies (serão baixadas via composer install)
+/vendor/
+composer.phar
+composer.lock
+
+# Configurações de Desenvolvimento
+.php-cs-fixer.php
+.php-cs-fixer.cache
+phpstan.neon
+phpunit.cache
+
+# Logs e Cache
+*.log
+.cache/
+/logs/
+
+# Configurações IDE/Editor
+.vscode/settings.json
+.idea/
+*.swp
+*.swo
+*~
+
+# Arquivos Temporários
+*.tmp
+*.temp
+*.bak
+*.orig
+
+# OS específicos
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# WordPress específicos
+wp-config.php
+.htaccess
+/uploads/
+/upgrade/
+
+# Arquivos de build/dist
+/dist/
+/build/
+node_modules/
+
+# Configurações locais
+.env
+.env.local
+config.local.php
